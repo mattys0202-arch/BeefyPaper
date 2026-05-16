@@ -88,7 +88,7 @@ index 91b8aa6a1..0c106ea9c 100644
 +                }
 +                // Paper end
                  log.log( Level.SEVERE, "------------------------------" );
-                 log.log( Level.SEVERE, "Server thread dump (Look for plugins here before reporting to Paper!):" );
+                 log.log( Level.SEVERE, "Server thread dump (Look for plugins here before reporting to BeefyPaper!):" );
                  dumpThread( ManagementFactory.getThreadMXBean().getThreadInfo( MinecraftServer.getServer().primaryThread.getId(), Integer.MAX_VALUE ), log );
 -- 
 2.18.0

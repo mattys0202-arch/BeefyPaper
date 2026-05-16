@@ -1,7 +1,7 @@
 From 52755667f1f619ec704fc039220647e7d105956d Mon Sep 17 00:00:00 2001
 From: Zach Brown <zach.brown@destroystokyo.com>
 Date: Tue, 1 Mar 2016 14:32:43 -0600
-Subject: [PATCH] Show 'Paper' in client crashes, server lists, and Mojang
+Subject: [PATCH] Show 'BeefyPaper' in client crashes, server lists, and Mojang
  stats
 
 
@@ -15,7 +15,7 @@ index 8361888c2..3623751bf 100644
              properties.setProperty("eula", "false");
 -            properties.store(fileoutputstream, "By changing the setting below to TRUE you are indicating your agreement to our EULA (https://account.mojang.com/documents/minecraft_eula).");
 +            properties.store(fileoutputstream, "By changing the setting below to TRUE you are indicating your agreement to our EULA (https://account.mojang.com/documents/minecraft_eula)." +
-+                    "\nand also agreeing that tacos are tasty.");  // Paper - fix lag
++                    "\nand also agreeing that tacos are tasty.");  // BeefyPaper - fix lag
          } catch (Exception exception) {
              EULA.a.warn("Failed to save {}", this.b, exception);
          } finally {
@@ -28,7 +28,7 @@ index 8d08b536a..92d480251 100644
  
      public String getServerModName() {
 -        return "Spigot"; // Spigot - Spigot > // CraftBukkit - cb > vanilla!
-+        return "Paper"; //Paper - Paper > // Spigot - Spigot > // CraftBukkit - cb > vanilla!
++        return "BeefyPaper"; //BeefyPaper - BeefyPaper > // Spigot - Spigot > // CraftBukkit - cb > vanilla!
      }
  
      public CrashReport b(CrashReport crashreport) {
@@ -41,7 +41,7 @@ index 9042deed6..33b40ffc2 100644
  
  public final class CraftServer implements Server {
 -    private final String serverName = "CraftBukkit";
-+    private final String serverName = "Paper";
++    private final String serverName = "BeefyPaper";
      private final String serverVersion;
      private final String bukkitVersion = Versioning.getBukkitVersion();
      private final Logger logger = Logger.getLogger("Minecraft");
@@ -54,7 +54,7 @@ index 96585fb24..f95da9e26 100644
                      if (buildDate.before(deadline.getTime())) {
                          System.err.println("*** Error, this build is outdated ***");
 -                        System.err.println("*** Please download a new build as per instructions from https://www.spigotmc.org/ ***");
-+                        System.err.println("*** Please download a new build as per instructions from https://paperci.emc.gs/ ***"); // Paper
++                        System.err.println("*** Please download a new build as per instructions from https://github.com/mattys0202-arch/BeefyPaper ***"); // BeefyPaper
                          System.err.println("*** Server will start in 15 seconds ***");
                          Thread.sleep(TimeUnit.SECONDS.toMillis(15));
                      }
@@ -67,7 +67,7 @@ index 94a3d4237..91b8aa6a1 100644
      private WatchdogThread(long timeoutTime, boolean restart)
      {
 -        super( "Spigot Watchdog Thread" );
-+        super( "Paper Watchdog Thread" );
++        super( "BeefyPaper Watchdog Thread" );
          this.timeoutTime = timeoutTime;
          this.restart = restart;
      }
@@ -76,10 +76,10 @@ index 94a3d4237..91b8aa6a1 100644
                  Logger log = Bukkit.getServer().getLogger();
                  log.log( Level.SEVERE, "The server has stopped responding!" );
 -                log.log( Level.SEVERE, "Please report this to http://www.spigotmc.org/" );
-+                log.log( Level.SEVERE, "Please report this to https://github.com/PaperMC/Paper/issues" );
++                log.log( Level.SEVERE, "Please report this to https://github.com/mattys0202-arch/BeefyPaper/issues" );
                  log.log( Level.SEVERE, "Be sure to include ALL relevant console errors and Minecraft crash reports" );
 -                log.log( Level.SEVERE, "Spigot version: " + Bukkit.getServer().getVersion() );
-+                log.log( Level.SEVERE, "Paper version: " + Bukkit.getServer().getVersion() );
++                log.log( Level.SEVERE, "BeefyPaper version: " + Bukkit.getServer().getVersion() );
                  //
                  if(net.minecraft.server.World.haveWeSilencedAPhysicsCrash)
                  {
@@ -88,7 +88,7 @@ index 94a3d4237..91b8aa6a1 100644
                  //
                  log.log( Level.SEVERE, "------------------------------" );
 -                log.log( Level.SEVERE, "Server thread dump (Look for plugins here before reporting to Spigot!):" );
-+                log.log( Level.SEVERE, "Server thread dump (Look for plugins here before reporting to Paper!):" );
++                log.log( Level.SEVERE, "Server thread dump (Look for plugins here before reporting to BeefyPaper!):" );
                  dumpThread( ManagementFactory.getThreadMXBean().getThreadInfo( MinecraftServer.getServer().primaryThread.getId(), Integer.MAX_VALUE ), log );
                  log.log( Level.SEVERE, "------------------------------" );
                  //

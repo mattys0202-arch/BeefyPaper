@@ -27,7 +27,7 @@ index 7c81917d..3889d668 100644
  
 -    <name>Spigot-API</name>
 -    <url>https://www.spigotmc.org/</url>
-+    <name>Paper-API</name>
++    <name>BeefyPaper-API</name>
 +    <url>https://github.com/PaperMC/Paper</url>
      <description>An enhanced plugin API for Minecraft servers.</description>
  

@@ -1,7 +1,7 @@
 From 41ab68c2065785eadb3187c52f0f1711df713537 Mon Sep 17 00:00:00 2001
 From: Zach Brown <zach.brown@destroystokyo.com>
 Date: Fri, 24 Mar 2017 23:56:01 -0500
-Subject: [PATCH] Paper Metrics
+Subject: [PATCH] BeefyPaper Metrics
 
 Removes Spigot's mcstats metrics in favor of a system using bStats
 
@@ -599,7 +599,7 @@ index 000000000..e257d6b36
 +            boolean logFailedRequests = config.getBoolean("logFailedRequests", false);
 +            // Only start Metrics, if it's enabled in the config
 +            if (config.getBoolean("enabled", true)) {
-+                Metrics metrics = new Metrics("Paper", serverUUID, logFailedRequests, Bukkit.getLogger());
++                Metrics metrics = new Metrics("BeefyPaper", serverUUID, logFailedRequests, Bukkit.getLogger());
 +
 +                metrics.addCustomChart(new Metrics.SimplePie("minecraft_version", () -> {
 +                    String minecraftVersion = Bukkit.getVersion();
@@ -660,7 +660,7 @@ index 3d8ee9ed3..5ab2cf6ee 100644
          CONFIG_FILE = configFile;
 @@ -72,6 +73,11 @@ public class PaperConfig {
          for (Map.Entry<String, Command> entry : commands.entrySet()) {
-             MinecraftServer.getServer().server.getCommandMap().register(entry.getKey(), "Paper", entry.getValue());
+             MinecraftServer.getServer().server.getCommandMap().register(entry.getKey(), "BeefyPaper", entry.getValue());
          }
 +
 +        if (!metricsStarted) {
@@ -678,7 +678,7 @@ index 1b5158c0d..9ce3e1365 100644
              MinecraftServer.getServer().server.getCommandMap().register( entry.getKey(), "Spigot", entry.getValue() );
          }
  
-+        /* // Paper - Replace with our own
++        /* // BeefyPaper - Replace with our own
          if ( metrics == null )
          {
              try
@@ -686,7 +686,7 @@ index 1b5158c0d..9ce3e1365 100644
                  Bukkit.getServer().getLogger().log( Level.SEVERE, "Could not start metrics service", ex );
              }
          }
-+        */ // Paper end
++        */ // BeefyPaper end
      }
  
      static void readConfig(Class<?> clazz, Object instance)

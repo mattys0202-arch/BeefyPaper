@@ -127,7 +127,7 @@ index 00000000..a4b0901c
 +import java.util.regex.Pattern;
 +
 +public final class MCUtil {
-+    private static final Executor asyncExecutor = Executors.newSingleThreadExecutor(new ThreadFactoryBuilder().setNameFormat("Paper Async Task Handler Thread - %1$d").build());
++    private static final Executor asyncExecutor = Executors.newSingleThreadExecutor(new ThreadFactoryBuilder().setNameFormat("BeefyPaper Async Task Handler Thread - %1$d").build());
 +
 +    private MCUtil() {}
 +

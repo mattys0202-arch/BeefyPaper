@@ -497,7 +497,7 @@ index be78ce2ad9..5b1aae5587 100644
 +
 +
  public final class CraftServer implements Server {
-     private final String serverName = "Paper";
+     private final String serverName = "BeefyPaper";
      private final String serverVersion;
 @@ -1926,5 +1930,21 @@ public final class CraftServer implements Server {
      public boolean suggestPlayerNamesWhenNullTabCompletions() {

@@ -58,6 +58,6 @@ function savePatches {
     echo "  Patches saved for $what to $what_name-Patches/"
 }
 
-savePatches "$workdir/Spigot/Spigot-API" "Paper-API"
-savePatches "$workdir/Spigot/Spigot-Server" "Paper-Server"
+savePatches "$workdir/Spigot/Spigot-API" "BeefyPaper-API"
+savePatches "$workdir/Spigot/Spigot-Server" "BeefyPaper-Server"
 ) || exit 1

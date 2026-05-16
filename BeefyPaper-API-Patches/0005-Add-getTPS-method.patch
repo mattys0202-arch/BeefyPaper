@@ -15,7 +15,7 @@ index e1898343..4f094f7b 100644
 +    // Paper start
 +    /**
 +     * Gets the current server TPS
-+     * @return current server TPS (1m, 5m, 15m in Paper-Server)
++     * @return current server TPS (1m, 5m, 15m in BeefyPaper-Server)
 +     */
 +    public static double[] getTPS() {
 +        return server.getTPS();
@@ -37,7 +37,7 @@ index 30b99241..a503bb49 100644
 +    /**
 +     * Gets the current server TPS
 +     *
-+     * @return current server TPS (1m, 5m, 15m in Paper-Server)
++     * @return current server TPS (1m, 5m, 15m in BeefyPaper-Server)
 +     */
 +    public double[] getTPS();
 +    // Paper end

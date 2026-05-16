@@ -9,7 +9,7 @@ workdir="$basedir/work"
 minecraftversion=$(cat "$workdir/BuildData/info.json"  | grep minecraftVersion | cut -d '"' -f 4)
 decompiledir="$workdir/Minecraft/$minecraftversion"
 nms="$decompiledir/net/minecraft/server"
-papernms="Paper-Server/src/main/java/net/minecraft/server"
+beefynms="BeefyPaper-Server/src/main/java/net/minecraft/server"
 mcdevsrc="${decompiledir}/src/net/minecraft/server"
 rm -rf "${mcdevsrc}"
 mkdir -p "${mcdevsrc}"
@@ -18,8 +18,8 @@ cp ${nms}/*.java "${mcdevsrc}/"
 for file in "${nms}/"*
 do
     file=${file##*/}
-    # test if in Paper folder - already imported
-    if [ -f "${papernms}/${file}" ]; then
+    # test if in BeefyPaper folder - already imported
+    if [ -f "${beefynms}/${file}" ]; then
         # remove from mcdevsrc folder
         rm -f "${mcdevsrc}/${file}"
     fi

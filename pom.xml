@@ -4,18 +4,18 @@
     <modelVersion>4.0.0</modelVersion>
 
     <!-- Avoid making changes to this file, it has to be deployed manually -->
-    <groupId>com.destroystokyo.paper</groupId>
-    <artifactId>paper-parent</artifactId>
+    <groupId>io.beefypaper</groupId>
+    <artifactId>beefypaper-parent</artifactId>
     <version>dev-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>Paper-Parent</name>
-    <description>Parent project for all Paper modules.</description>
-    <url>https://github.com/PaperMC/Paper</url>
+    <name>BeefyPaper-Parent</name>
+    <description>Parent project for all BeefyPaper modules.</description>
+    <url>https://github.com/mattys0202-arch/BeefyPaper</url>
 
     <modules>
-        <module>Paper-Server</module>
-        <module>Paper-API</module>
+        <module>BeefyPaper-Server</module>
+        <module>BeefyPaper-API</module>
     </modules>
 
     <build>
@@ -43,11 +43,11 @@
 
     <distributionManagement>
         <repository>
-            <id>papermc-releases</id>
+            <id>beefypaper-releases</id>
             <url>https://papermc.io/repo/repository/maven-releases/</url>
         </repository>
         <snapshotRepository>
-            <id>papermc-snapshots</id>
+            <id>beefypaper-snapshots</id>
             <url>https://papermc.io/repo/repository/maven-snapshots/</url>
         </snapshotRepository>
     </distributionManagement>

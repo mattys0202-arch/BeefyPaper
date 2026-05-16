@@ -89,10 +89,10 @@ echo "Importing MC Dev"
 # Apply paper
 cd "$basedir"
 (
-    applyPatch "work/Spigot/Spigot-API" Paper-API HEAD &&
-    applyPatch "work/Spigot/Spigot-Server" Paper-Server HEAD
+    applyPatch "work/Spigot/Spigot-API" BeefyPaper-API HEAD &&
+    applyPatch "work/Spigot/Spigot-Server" BeefyPaper-Server HEAD
 ) || (
-    echo "Failed to apply Paper Patches"
+    echo "Failed to apply BeefyPaper Patches"
     exit 1
 ) || exit 1
 ) || exit 1

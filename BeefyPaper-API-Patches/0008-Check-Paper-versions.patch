@@ -1,7 +1,7 @@
 From 20265a5d5266c8df40625c55cee8dc01201174b3 Mon Sep 17 00:00:00 2001
 From: Zach Brown <zach.brown@destroystokyo.com>
 Date: Mon, 29 Feb 2016 17:58:01 -0600
-Subject: [PATCH] Check Paper versions
+Subject: [PATCH] Check BeefyPaper versions
 
 
 diff --git a/src/main/java/org/bukkit/command/defaults/VersionCommand.java b/src/main/java/org/bukkit/command/defaults/VersionCommand.java
@@ -45,8 +45,8 @@ index 386d841b..3005b099 100644
 -                setVersionMessage("Error obtaining version information");
 -            } else {
 -                if (cbVersions == 0 && spigotVersions == 0) {
-+        if (version.startsWith("git-Paper-")) {
-+            String[] parts = version.substring("git-Paper-".length()).split("[-\\s]");
++        if (version.startsWith("git-BeefyPaper-")) {
++            String[] parts = version.substring("git-BeefyPaper-".length()).split("[-\\s]");
 +            int distance = getDistance(null, parts[0]);
 +            switch (distance) {
 +                case -1:

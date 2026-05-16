@@ -64,10 +64,10 @@ fi
 # JAR CHECK
 #
 
-jar="$basedir/Paper-Server/target/paper-${minecraftversion}.jar"
+jar="$basedir/BeefyPaper-Server/target/paper-${minecraftversion}.jar"
 if [ ! -f "$jar" ] || [ "$2" == "build" ] || [ "$3" == "build" ]; then
 (
-    echo "Building Paper"
+    echo "Building BeefyPaper"
     cd "$basedir"
     ./paper patch
     mvn clean install
@@ -87,7 +87,7 @@ baseargs="$baseargs -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,addres
 
 cmd="java ${PAPER_TEST_BASE_JVM_ARGS:-$baseargs} ${PAPER_TEST_EXTRA_JVM_ARGS} -jar $jar"
 screen_command="screen -DURS papertest $cmd"
-tmux_command="tmux new-session -A -s Paper -n 'Paper Test' -c '$(pwd)' '$cmd'"
+tmux_command="tmux new-session -A -s BeefyPaper -n 'BeefyPaper Test' -c '$(pwd)' '$cmd'"
 
 #
 # MULTIPLEXER CHOICE

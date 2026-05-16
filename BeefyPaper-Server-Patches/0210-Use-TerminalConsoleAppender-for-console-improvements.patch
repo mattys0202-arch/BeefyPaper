@@ -112,7 +112,7 @@ index 000000000..116d1b3bf
 +    @Override
 +    protected LineReader buildReader(LineReaderBuilder builder) {
 +        return super.buildReader(builder
-+                .appName("Paper")
++                .appName("BeefyPaper")
 +                .completer(new ConsoleCommandCompleter(this.server))
 +        );
 +    }
